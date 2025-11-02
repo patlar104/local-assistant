@@ -1,0 +1,12 @@
+{
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "editor.formatOnSave": false,
+  "files.eol": "\r\n",
+  "files.exclude": {
+    "**/.venv": false,
+    "**/node_modules": true,
+    "**/data/*.db*": true
+  },
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.terminal.activateEnvironment": true
+}

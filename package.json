@@ -1,0 +1,36 @@
+{
+  "name": "local-assistant",
+  "version": "1.0.0",
+  "description": "Modular, offline-first local AI assistant (Windows-native)",
+  "main": "orchestrator/index.js",
+  "scripts": {
+    "start": "node orchestrator/index.js",
+    "dev": "nodemon --watch orchestrator --watch ui orchestrator/index.js",
+    "test": "node --test",
+    "lint": "eslint . --quiet",
+    "format": "prettier --check .",
+    "format:write": "prettier --write ."
+  },
+  "keywords": [
+    "offline",
+    "local-first",
+    "ai",
+    "orchestrator",
+    "llama"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.1",
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "libsodium-wrappers": "^0.7.15"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.0",
+    "nodemon": "^3.1.7",
+    "prettier": "^3.6.2"
+  }
+}

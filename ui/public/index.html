@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Local Assistant</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Local Assistant</h1>
+      <div id="chat"></div>
+      <form id="form">
+        <textarea id="input" rows="4" placeholder="Type your message..." required></textarea>
+        <div class="row">
+          <label> <input type="checkbox" id="mem" checked /> Enable memory </label>
+          <button type="submit">Send</button>
+        </div>
+      </form>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
